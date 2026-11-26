@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guayaquil Bajo Asedio — RA histórica</title>
+<meta name="description" content="Explora, con la cámara de tu teléfono, las estaciones históricas de las invasiones piratas a Guayaquil. Funciona sin conexión.">
+<meta name="theme-color" content="#0b1220">
+<meta name="color-scheme" content="dark">
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="GBA Ruta">
+
+<!-- Security: no third-party scripts/trackers; strict-ish CSP for a static app -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'self'; media-src 'self' blob:; base-uri 'self'; form-action 'self'">
+
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div id="app">
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark">⚓</span>
+      <div>
+        <div class="word">Guayaquil Bajo Asedio</div>
+        <div class="sub">GBA-RA · Bitácora de asedio</div>
+      </div>
+    </div>
+    <a class="icon-btn" href="../" title="Sobre el proyecto" aria-label="Sobre el proyecto" style="margin-left:auto;margin-right:8px;text-decoration:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6"/><path d="M12 7.5v.01"/></svg></a>
+    <button id="install-btn" class="icon-btn" style="display:none" title="Instalar en el teléfono" aria-label="Instalar en el teléfono">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><rect x="4" y="18" width="16" height="3" rx="1"/></svg>
+    </button>
+  </header>
+
+  <div id="offline-banner-slot" style="padding: 0 18px;"></div>
+
+  <main id="main-view" data-view></main>
+
+  <nav id="bottom-nav" class="bottom-nav" aria-label="Navegación principal"></nav>
+</div>
+
+<div id="ar-root" style="display:none"></div>
+
+<script src="js/db.js"></script>
+<script src="js/telemetry.js"></script>
+<script src="js/ar.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

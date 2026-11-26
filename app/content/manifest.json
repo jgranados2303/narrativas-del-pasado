@@ -1,0 +1,218 @@
+{
+  "project": {
+    "id": "GBA",
+    "name": "Guayaquil Bajo Asedio",
+    "status": "ACTIVE",
+    "defaultLocale": "es-EC",
+    "schemaVersion": 1
+  },
+  "manifestVersion": "2026.10.25-1",
+  "generatedAt": "2026-10-25T00:00:00-05:00",
+  "scenes": [
+    {
+      "id": "GBA-AR-001",
+      "sequence": 1,
+      "slug": "el-cerco-de-1687",
+      "status": "PUBLISHED",
+      "contentVersion": 2,
+      "title": "El Cerco de 1687",
+      "shortDescription": "La ciudad cae en manos de cerca de 500 filibusteros ingleses y franceses y es saqueada e incendiada.",
+      "year": 1687,
+      "dateLabel": "21 de abril de 1687",
+      "period": "Colonia española — siglo XVII",
+      "riverProgress": 0.82,
+      "locationName": "Ciudad vieja de Guayaquil, cerro Santa Ana",
+      "narrative": [
+        "El 21 de abril de 1687, una fuerza de aproximadamente 500 hombres —ingleses y franceses— atacó Guayaquil al mando del inglés George D'Hout, junto a los capitanes franceses Picard y Grogniet.",
+        "El cabildo había reforzado la plaza con cerca de 250 milicianos, pero la defensa no bastó. Los atacantes tomaron la ciudad, la saquearon y la incendiaron: el fuego destruyó buena parte de la ciudad vieja.",
+        "La reconstrucción tomó años y dejó a la Real Audiencia de Quito discutiendo, con poco éxito, cómo financiar mejores defensas para el puerto.",
+        "Entre los participantes estaba el cronista francés Raveneau de Lussan, cuyo relato figura entre las fuentes más citadas sobre este episodio."
+      ],
+      "characters": [
+        { "id": "CH-DHOUT", "name": "George D'Hout", "role": "Capitán inglés", "description": "Comandó la fuerza combinada que tomó la ciudad el 21 de abril de 1687." },
+        { "id": "CH-PICARD", "name": "Picard", "role": "Capitán francés", "description": "Al mando de una de las cuadrillas francesas que se unieron al ataque." },
+        { "id": "CH-GROGNIET", "name": "Grogniet", "role": "Capitán francés", "description": "Filibustero francés que participó en la expedición de 1687." },
+        { "id": "CH-LUSSAN", "name": "Raveneau de Lussan", "role": "Cronista y filibustero", "description": "Participante francés cuyo relato escrito es una fuente muy citada sobre el asalto." }
+      ],
+      "hotspots": [
+        { "id": "HS-001-1", "x": 22, "y": 34, "icon": "bell", "title": "El cabildo en alerta", "detail": "En un intento anterior, los atacantes desistieron al ver la ciudad iluminada y suponer que sus habitantes estaban en alerta; en realidad celebraban la fiesta de la Santísima Cruz. En 1687 la plaza había sido reforzada con cerca de 250 milicianos." },
+        { "id": "HS-001-2", "x": 68, "y": 26, "icon": "ship", "title": "La llegada por el río", "detail": "Los atacantes llegaron por el golfo y remontaron el Guayas, el camino de acceso al puerto, hasta tomar la ciudad el 21 de abril de 1687." },
+        { "id": "HS-001-3", "x": 40, "y": 62, "icon": "flame", "title": "El incendio de la ciudad vieja", "detail": "Tras el asalto y el saqueo, la ciudad fue incendiada. El fuego destruyó buena parte de su trazado y su reconstrucción llevó años." },
+        { "id": "HS-001-4", "x": 78, "y": 70, "icon": "hammer", "title": "La reconstrucción", "detail": "Guayaquil tardó años en reconstruirse. El episodio reabrió el debate sobre cómo fortificar el puerto, aunque con escasos recursos." }
+      ],
+      "activity": {
+        "id": "ACT-GBA-001",
+        "questions": [
+          {
+            "id": "Q-001-1",
+            "prompt": "¿En qué año ocurrió el asalto pirata más destructivo que sufrió Guayaquil en el siglo XVII?",
+            "options": ["1624", "1687", "1741", "1709"],
+            "correctIndex": 1,
+            "explanation": "El 21 de abril de 1687 una fuerza de cerca de 500 filibusteros tomó e incendió la ciudad."
+          },
+          {
+            "id": "Q-001-2",
+            "prompt": "¿Aproximadamente cuántos milicianos defendían la ciudad ese día?",
+            "options": ["50", "250", "1000", "800"],
+            "correctIndex": 1,
+            "explanation": "El cabildo había reunido cerca de 250 milicianos, un número insuficiente frente a los atacantes."
+          },
+          {
+            "id": "Q-001-3",
+            "prompt": "¿Qué le ocurrió a la ciudad durante el asalto?",
+            "options": [
+              "Fue liberada por refuerzos de Quito",
+              "Los atacantes se retiraron sin daños mayores",
+              "Fue saqueada e incendiada",
+              "Los habitantes negociaron un tratado permanente"
+            ],
+            "correctIndex": 2,
+            "explanation": "La ciudad fue saqueada e incendiada, y su reconstrucción tomó años."
+          }
+        ]
+      },
+      "sources": [
+        { "label": "Sebastián I. Donoso — «Piratas en Guayaquil: historia del asalto de 1687»" },
+        { "label": "El Telégrafo — «La Perla del Pacífico, al acecho de los piratas»" },
+        { "label": "Enciclopedia del Ecuador — «Piratas en Guayaquil»" }
+      ]
+    },
+    {
+      "id": "GBA-AR-002",
+      "sequence": 2,
+      "slug": "el-rescate-de-1709",
+      "status": "PUBLISHED",
+      "contentVersion": 2,
+      "title": "El Rescate de 1709",
+      "shortDescription": "Corsarios ingleses toman la ciudad, saquean sus iglesias y piden rescate; el relato de Rogers recoge también su paso por Galápagos.",
+      "year": 1709,
+      "dateLabel": "1709",
+      "period": "Colonia española — inicios del siglo XVIII",
+      "riverProgress": 0.90,
+      "locationName": "Iglesias y casas principales de Guayaquil",
+      "narrative": [
+        "En 1709, una expedición corsaria inglesa al mando del capitán Woodes Rogers —con el navegante William Dampier a bordo— tomó Guayaquil.",
+        "A diferencia de un pirata común, un corsario operaba bajo autorización de su corona para atacar navíos y puertos enemigos, lo que no hizo el asalto menos violento para la población.",
+        "Los atacantes saquearon las iglesias y tomaron rehenes para exigir un rescate antes de retirarse.",
+        "Rogers relató el episodio en su libro 'A Cruising Voyage Round the World', que incluye además datos económicos y geográficos de la zona e información de su viaje por las islas Galápagos."
+      ],
+      "characters": [
+        { "id": "CH-ROGERS", "name": "Woodes Rogers", "role": "Capitán corsario inglés", "description": "Comandó la expedición de 1709 y publicó después un relato detallado del viaje." },
+        { "id": "CH-DAMPIER", "name": "William Dampier", "role": "Navegante y escritor de viajes", "description": "Viajaba con la expedición; sus propios relatos de viaje, igual que los de Rogers, aportaron datos geográficos y económicos de la región." }
+      ],
+      "hotspots": [
+        { "id": "HS-002-1", "x": 30, "y": 30, "icon": "ship", "title": "La expedición corsaria", "detail": "La expedición de Woodes Rogers, con William Dampier a bordo, llegó a Guayaquil en 1709." },
+        { "id": "HS-002-2", "x": 60, "y": 40, "icon": "church", "title": "El saqueo de los templos", "detail": "Las iglesias de la ciudad fueron saqueadas durante la ocupación." },
+        { "id": "HS-002-3", "x": 45, "y": 65, "icon": "coin", "title": "Rehenes y rescate", "detail": "Los corsarios tomaron rehenes y pidieron un rescate a cambio de retirarse." },
+        { "id": "HS-002-4", "x": 75, "y": 55, "icon": "compass", "title": "El relato de Galápagos", "detail": "El libro de Rogers incluye también información de su viaje por las islas Galápagos, además de datos económicos y geográficos de la región." }
+      ],
+      "activity": {
+        "id": "ACT-GBA-002",
+        "questions": [
+          {
+            "id": "Q-002-1",
+            "prompt": "¿Quién comandó la expedición corsaria que tomó Guayaquil en 1709?",
+            "options": ["George D'Hout", "Woodes Rogers", "Francis Drake", "Henry Morgan"],
+            "correctIndex": 1,
+            "explanation": "Woodes Rogers lideró la expedición y más tarde publicó su propio relato del episodio."
+          },
+          {
+            "id": "Q-002-2",
+            "prompt": "¿Qué diferencia a un corsario de un pirata, en términos generales?",
+            "options": [
+              "El corsario nunca ataca ciudades",
+              "El corsario actúa con autorización de su corona",
+              "No hay ninguna diferencia real",
+              "El corsario nunca toma rehenes"
+            ],
+            "correctIndex": 1,
+            "explanation": "Un corsario operaba con licencia de su gobierno; un pirata actuaba por cuenta propia. Para la población atacada, la distinción legal no cambiaba mucho el resultado."
+          },
+          {
+            "id": "Q-002-3",
+            "prompt": "¿De qué manera quedó registrado el episodio de 1709?",
+            "options": [
+              "Solo en la tradición oral",
+              "En el libro de Rogers «A Cruising Voyage Round the World»",
+              "En un tratado de paz firmado en Quito",
+              "No quedó ningún registro"
+            ],
+            "correctIndex": 1,
+            "explanation": "Rogers lo narró en su libro, que incluye datos de la zona e información de su paso por las islas Galápagos."
+          }
+        ]
+      },
+      "sources": [
+        { "label": "La Revista (El Universo) — «Piratas y corsarios»" },
+        { "label": "Woodes Rogers — «A Cruising Voyage Round the World» (1712), tal como lo resume la fuente anterior" },
+        { "label": "Enciclopedia del Ecuador — «Piratas en Guayaquil»" }
+      ]
+    },
+    {
+      "id": "GBA-AR-003",
+      "sequence": 3,
+      "slug": "las-defensas-del-guayas",
+      "status": "PUBLISHED",
+      "contentVersion": 2,
+      "title": "Las Defensas del Guayas",
+      "shortDescription": "Tras años de incursiones, la ciudad intenta protegerse: trincheras, manglares y milicias, siempre con pocos recursos.",
+      "year": null,
+      "dateLabel": "Respuesta defensiva colonial",
+      "period": "Colonia española — siglo XVII y XVIII",
+      "riverProgress": 0.55,
+      "locationName": "Ruta fluvial entre Puná y Guayaquil",
+      "narrative": [
+        "Guayaquil era un puerto codiciado: el último puerto importante antes de seguir la ruta hacia el norte, al que los atacantes llegaban sobre todo subiendo el río Guayas desde la isla Puná.",
+        "Para protegerse, construyeron trincheras y confiaron en que los manglares y las rocas de la ribera funcionaran como una defensa natural efectiva.",
+        "La falta de fondos y la lentitud burocrática eran los principales obstáculos de la estrategia defensiva: en la Junta que discutió la defensa de Quito y Guayaquil apenas se formaron cuatro compañías de milicias de caballería.",
+        "Esta estación no narra un asalto puntual, sino la respuesta —casi siempre insuficiente— de una ciudad que aprendía, ataque tras ataque, a anticipar el peligro."
+      ],
+      "characters": [
+        { "id": "CH-CABILDO", "name": "El cabildo de Guayaquil", "role": "Gobierno local", "description": "Responsable de organizar milicias y defensas con recursos casi siempre escasos." },
+        { "id": "CH-AUDIENCIA", "name": "Real Audiencia de Quito", "role": "Autoridad colonial", "description": "Debatía el financiamiento de la defensa del puerto, con resultados limitados y lentos." }
+      ],
+      "hotspots": [
+        { "id": "HS-003-1", "x": 25, "y": 75, "icon": "compass", "title": "La ruta desde Puná", "detail": "Los atacantes solían llegar a Guayaquil subiendo desde la isla Puná por el caudaloso río Guayas." },
+        { "id": "HS-003-2", "x": 55, "y": 50, "icon": "shield", "title": "Las trincheras junto al río", "detail": "Se construyeron trincheras para proteger el puerto frente a las incursiones." },
+        { "id": "HS-003-3", "x": 70, "y": 30, "icon": "leaf", "title": "Los manglares como escudo natural", "detail": "Se confiaba también en los manglares y las rocas de la ribera como defensa natural." },
+        { "id": "HS-003-4", "x": 40, "y": 20, "icon": "scroll", "title": "La Junta de Defensa", "detail": "Las autoridades discutieron cómo defender Quito y Guayaquil, pero la burocracia y la falta de fondos hicieron que apenas se formaran cuatro compañías de milicias de caballería." }
+      ],
+      "activity": {
+        "id": "ACT-GBA-003",
+        "questions": [
+          {
+            "id": "Q-003-1",
+            "prompt": "¿Por dónde solían llegar los atacantes hasta Guayaquil?",
+            "options": ["Por tierra, desde Quito", "Subiendo el río Guayas desde la isla Puná", "Por el actual canal de Panamá", "No había una ruta habitual"],
+            "correctIndex": 1,
+            "explanation": "La isla Puná, en la entrada del golfo, era el punto de paso hacia el río Guayas."
+          },
+          {
+            "id": "Q-003-2",
+            "prompt": "¿Qué limitó principalmente la construcción de mejores defensas?",
+            "options": [
+              "La falta de interés de la población",
+              "La falta de presupuesto y la lentitud burocrática",
+              "La prohibición de fortificar el puerto",
+              "La ausencia total de amenazas"
+            ],
+            "correctIndex": 1,
+            "explanation": "La falta de fondos y la burocracia limitaron lo que se pudo construir y organizar."
+          },
+          {
+            "id": "Q-003-3",
+            "prompt": "¿Qué elemento natural se esperaba que sirviera también de defensa junto al río?",
+            "options": ["Los manglares y las rocas de la ribera", "Un cañón submarino", "Un muro de piedra completo", "Ninguno, solo defensas humanas"],
+            "correctIndex": 0,
+            "explanation": "Manglares y rocas complementaban las trincheras construidas para proteger el puerto."
+          }
+        ]
+      },
+      "sources": [
+        { "label": "El Telégrafo — «La Perla del Pacífico, al acecho de los piratas»" },
+        { "label": "Saga Tevé — «1687: Piratas en el Puerto Principal de Ecuador»" },
+        { "label": "Enciclopedia del Ecuador — «Piratas en Guayaquil»" }
+      ]
+    }
+  ]
+}
